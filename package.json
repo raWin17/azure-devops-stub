@@ -1,0 +1,28 @@
+{
+  "name": "azure-devops-stub",
+  "version": "1.0.0",
+  "description": "This is a stub of Azure DevOps which will help developers to test in their local without sending actual request to Azure APIs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/raWin17/azure-devops-stub.git"
+  },
+  "keywords": [
+    "Nodejs",
+    "AzureDevOps",
+    "stub"
+  ],
+  "author": "Ravin Patel",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/raWin17/azure-devops-stub/issues"
+  },
+  "homepage": "https://github.com/raWin17/azure-devops-stub#readme",
+  "dependencies": {
+    "mockttp": "^4.1.0"
+  }
+}
